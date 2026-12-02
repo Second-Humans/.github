@@ -6,7 +6,7 @@
 
 [HundredLives](https://github.com/atishaypahadiya/HundredLives) · [Itten](https://github.com/atishaypahadiya/Itten) · [Erlang](https://github.com/atishaypahadiya/Erlang) · [Personalities](https://github.com/atishaypahadiya/Personalities)
 
-<img src="https://raw.githubusercontent.com/Second-Humans/.github/main/profile/assets/methods.png" alt="Research area 02. Report SH-001. 0.06 degrees: the gap between predicted and true position of Neptune, seen from Earth, 23 September 1846. Fit uncertainty plus or minus 0.13 degrees." width="100%">
+<img src="https://raw.githubusercontent.com/Second-Humans/.github/main/profile/assets/methods.png" alt="Research area 02. Report SH-001. 0.06 degrees: the gap between the fit's median and the true position of Neptune, seen from Earth, 23 September 1846. The 68 percent interval is 4.2 degrees wide." width="100%">
 
 [neptune-fork](https://github.com/atishaypahadiya/neptune-fork) · [Cite it by DOI](https://doi.org/10.5281/zenodo.24121059)
 
