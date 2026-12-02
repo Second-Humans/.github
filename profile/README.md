@@ -1,21 +1,29 @@
 # Second Humans
 
-Engineering agents that replace human work, and the tools to monitor them.
+Agents now do human work. Second Humans studies what they do with it.
 
-As agents take over work people used to do, two problems matter to me. The first is building agents that can actually stand in for a person. The second is measuring what they do once they act, and every project here sits on one of those two sides.
+An agent is a second human. It stands where a person stood, and it does not say when it is wrong. We build them, then we check them.
 
-## Design: agents that act for a person
+## Monitor
 
-- **Consciouss**: a desktop agent that watched the screen and acted across the browser and OS. Cofounded; went through Beta University (Cohort 8).
-- **Compound**: an agent that plans a real person's life. It grew out of HundredLives.
+What does an agent do once it acts?
 
-## Monitor: instruments that watch what agents do
-
-- **[HundredLives](https://github.com/atishaypahadiya/HundredLives)**: one LLM agent lives the same simulated year 80 times, with a referee model and seeded dice, to measure how far its choices spread and where they converge.
-- **[Itten](https://github.com/atishaypahadiya/Itten)**, **Kerckhoffs**, **[Erlang](https://github.com/atishaypahadiya/Erlang)**: checkers for software written by agents, covering design fidelity, security, and behavior under load.
+- **[HundredLives](https://github.com/atishaypahadiya/HundredLives).** One agent lives the same simulated year eighty times. The record shows what it chose.
+- **[Itten](https://github.com/atishaypahadiya/Itten).** An agent wrote the design system. Itten reads it and reports what fails.
+- **[Erlang](https://github.com/atishaypahadiya/Erlang).** An agent built the service. Erlang reads its source and reports where it will fail under load.
+- **Kerckhoffs.** An agent wrote the code. Kerckhoffs finds what it left open. Not yet public.
+- **[Personalities](https://github.com/atishaypahadiya/Personalities).** The Delphi method for your work. Eleven readers write alone, read each other blind, and a chair maps where they agree and where they split.
 
 ## Methods
 
-- **[neptune-fork](https://github.com/atishaypahadiya/neptune-fork)**: a preregistered refit of Le Verrier's 1846 prediction of Neptune from his own observations of Uranus, landing 0.06° from the real planet. Inference against known ground truth.
+How do you know an inference is right?
 
-Founded by Atishay Pahadiya · [GitHub](https://github.com/atishaypahadiya) · [LinkedIn](https://www.linkedin.com/in/atishaypahadiya) · [Email](mailto:atishay.pahadiya@sjsu.edu)
+- **[neptune-fork](https://github.com/atishaypahadiya/neptune-fork).** Le Verrier's 1846 prediction of Neptune, refit from his own observations of Uranus with a method fixed before the data was touched. On the night Neptune was found, the prediction falls 0.06° from the planet as seen from Earth, inside its own uncertainty of ±0.13°. [Cite it by DOI](https://doi.org/10.5281/zenodo.24121059).
+
+## Design
+
+What should an agent do in a person's place?
+
+- **Compound.** A system that plans a human life. It is tested on one, first.
+
+Founded in 2026 by Atishay Pahadiya. San José. [GitHub](https://github.com/atishaypahadiya) · [LinkedIn](https://www.linkedin.com/in/atishaypahadiya) · [Email](mailto:atishay.pahadiya@sjsu.edu)
