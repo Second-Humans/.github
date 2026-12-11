@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/Second-Humans/.github/main/profile/assets/hero.png" alt="Second Humans. Agents now do human work. Second Humans studies what they do with it. Independent research lab, San José, est. 2026." width="100%">
+<img src="https://raw.githubusercontent.com/Second-Humans/.github/main/profile/assets/hero.png" alt="Second Humans studies what AI agents do when they are given human work. Independent research lab, San José, est. 2026." width="100%">
 
-<img src="https://raw.githubusercontent.com/Second-Humans/.github/main/profile/assets/statement.png" alt="An agent is a second human. It stands where a person stood, and it does not say when it is wrong. We build them, then we check them." width="100%">
+<img src="https://raw.githubusercontent.com/Second-Humans/.github/main/profile/assets/statement.png" alt="An agent is a second human. It stands where a person stood, and it does not say when it is wrong. The lab builds them, then checks them." width="100%">
 
 <img src="https://raw.githubusercontent.com/Second-Humans/.github/main/profile/assets/monitor.png" alt="Research area 01. Monitor. What does an agent do once it acts? HundredLives, Itten, Kerckhoffs, Erlang, Personalities." width="100%">
 
